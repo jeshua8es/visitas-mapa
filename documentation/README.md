@@ -1,13 +1,54 @@
-# Visits CRUD App - Sistema de Gestión de Visitas Geolocalizadas
+#  Visitas Mapa – Laravel + Vue.js
 
-![Laravel](https://img.shields.io/badge/Laravel-10+-FF2D20?style=for-the-badge&logo=laravel)
-![Vue.js](https://img.shields.io/badge/Vue.js-3.4+-4FC08D?style=for-the-badge&logo=vue.js)
-![JWT](https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=json-web-tokens)
-![Leaflet](https://img.shields.io/badge/Leaflet-Maps-199900?style=for-the-badge&logo=leaflet)
+Proyecto desarrollado con **Laravel (Backend)** y **Vue.js 3 (Frontend)** con visualización geográfica usando **Leaflet**. Permite registrar visitas con ubicación exacta haciendo clic en el mapa.
 
-Sistema completo para gestión de visitas clientes con geolocalización, construido con Laravel, Vue.js y Leaflet.
 
-## Características Principales
+##  Funcionalidades principales
+
+ Registrar una nueva visita con:
+- Nombre del visitante  
+- Correo electrónico  
+- Ubicación geográfica (latitud y longitud) seleccionada directamente en el mapa  
+
+ Visualizar todas las visitas registradas:
+- En una lista ordenada  
+- Marcadores interactivos en el mapa  
+
+ Tecnologías modernas:
+- Laravel 10 (API RESTful)
+- Vue.js 3 + Composition API
+- Leaflet.js (mapa interactivo)
+- Vite (bundler rápido)
+
+
+
+##  Requisitos del sistema
+
+Asegúrate de tener instalado:
+
+- **PHP >= 8.1**
+- **Composer** (gestor de dependencias de PHP)
+- **Node.js >= 16** (con npm)
+- **MySQL** o MariaDB
+- **Git**
+
+
+##  Instalación paso a paso
+
+Sigue estos pasos para levantar el proyecto localmente.
+
+levanta el servidor desde consola: php artisan serve
+
+Accede a la aplicación desde:
+http://localhost:8000/mapa-visitas 
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/jeshua8es/visitas-mapa.git
+cd visitas-mapa
+
+
 
 -  **API RESTful** completa con Laravel
 -  **Autenticación JWT** segura
