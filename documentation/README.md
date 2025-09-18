@@ -39,16 +39,33 @@ Sigue estos pasos para levantar el proyecto localmente.
 
 levanta el servidor desde consola: php artisan serve
 
-Accede a la aplicación desde:
-http://localhost:8000/mapa-visitas 
-
-### 1. Clonar el repositorio
-
+# 1. Clonar repositorio
 ```bash
 git clone https://github.com/jeshua8es/visitas-mapa.git
 cd visitas-mapa
 
+# 2. Instalar dependencias
+composer install
+npm install
 
+# 3. Configurar ambiente
+cp .env.example .env
+php artisan key:generate
+
+# 4. Configurar base de datos en .env
+DB_DATABASE=visits_db
+DB_USERNAME=root
+DB_PASSWORD=
+
+# 5. Migrar y ejecutar
+php artisan migrate
+php artisan jwt:secret
+php artisan serve
+
+Accede a la aplicación desde:
+http://localhost:8000/mapa-visitas 
+
+/////////////////////////////////////////
 
 -  **API RESTful** completa con Laravel
 -  **Autenticación JWT** segura
